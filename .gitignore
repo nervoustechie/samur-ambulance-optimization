@@ -1,0 +1,84 @@
+# ========================
+# 1. Entornos virtuales y paquetes
+# ========================
+.venv/
+venv/
+.venv_old/
+env/
+ENV/
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+
+# ========================
+# 2. Caché y compilados de Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+cache/
+
+# ========================
+# 3. Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# ========================
+# 4. Solvers de optimización (Gurobi / Pyomo)
+# ========================
+gurobi.lic
+*.lic
+gurobi.log
+*.log
+*.mps
+*.lp
+*.ilp
+*.sol
+
+# ========================
+# 5. Datos y datasets pesados
+# ========================
+cache/
+__MACOSX/
+data/raw/seccionado_2025_extracted/
+data/raw/España_Seccionado2025_ETRS89H30/
+*.shp
+*.dbf
+*.shx
+*.prj
+*.sbn
+*.sbx
+*.CPG
+69213.csv
+
+data/processed/*
+!data/processed/.gitkeep
+
+# ========================
+# 6. Credenciales y secretos
+# ========================
+.env
+*.env
+config.local.*
+secrets.json
+
+# ========================
+# 7. Sistema operativo e IDEs
+# ========================
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+Thumbs.db
+.cursorignore
+.cursorindexingignore*.webarchive

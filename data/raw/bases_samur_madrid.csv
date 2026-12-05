@@ -1,0 +1,24 @@
+Base / Identificador,Distrito / Ubicación,Dirección Principal,Recursos Principales
+Base 0 (Central),Moncloa-Aravaca (Casa de Campo),"Ronda de las Provincias, 7","Servicios Centrales, Logística, USVA"
+Base 1 (El Espinillo),Villaverde,"Avenida Orovilla, 50","Unidades Móviles, Centro de Formación"
+Base 2 (Vallehermoso),Chamberí (San Bernardo),Calle de San Bernardo / Vallehermoso,"USVA, USVB, Unidades de Reacción"
+Base 3,Retiro,Paseo del Uruguay (Retiro),USVB de Intervención Rápida
+Base 4,Salamanca,Calle de Ayala,USVB urbana
+Base 5,Chamartín,Calle de Pío XII,USVA y Apoyo Operativo
+Base 6,Tetuán,Calle de Bravo Murillo,USVB operativa
+Base 7,Chamberí,Calle de Cea Bermúdez,USVB
+Base 8,Fuencarral-El Pardo,Avenida de Monforte de Lemos,USVA periférica
+Base 9,Moncloa-Aravaca,Avenida de Valladolid,USVB pasarela
+Base 10,Tetuán (Infanta Mercedes),"Calle de Infanta Mercedes, 32-34","Centro de Formación, USVA, USVB"
+Base 11,Carabanchel,Avenida de Carabanchel Alto,USVB distrito
+Base 12,Usera,Calle de Rafaela Ybarra,USVB
+Base 13,Puente de Vallecas,Calle de Sierra de Guadalupe,"Nueva Base - USVA, USVB"
+Base 14,Moratalaz,Calle de Fuente Carrantona,Nueva Base - Recursos Operativos
+Base 15,Ciudad Lineal,Calle de Hermanos García Noblejas,USVB
+Base 16,Fuencarral-El Pardo (Isla de Tabarca),"Calle del Doctor Ramón Castro Viejo, 47","Centro de Formación, Recursos Móviles"
+Base 17,Hortaleza,Calle de Mar de Cristal,USVB distrito
+Base 18,Villa de Vallecas,Calle de Real de Arganda,Nueva Base - Unidades de intervención
+Base 19,Vicalvaro,Calle de San Cipriano,USVB operativa
+Base 20,San Blas-Canillejas,Avenida de Arcentales,USVB distrito
+Base 21,Barajas,Avenida de Logroño,USVB aeropuerto-vía
+Base 22,Arganzuela (Legazpi),Paseo de la Chopera (Legazpi),Macroestructura Central de Coordinación Sanitaria

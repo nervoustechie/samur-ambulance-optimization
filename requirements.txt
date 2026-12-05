@@ -1,0 +1,35 @@
+# Data and geospatial
+numpy>=2.0,<3.0
+pandas>=2.2,<4.0
+geopandas
+matplotlib             # etl.ipynb
+
+# Plots (model notebooks)
+plotly>=5.22,<7.0
+nbformat>=4.2          # needed by plotly to render figures in notebooks
+kaleido>=1.0           # PNG/JPG export; needs Chrome once: `plotly_get_chrome -y`
+
+# ETL
+requests
+beautifulsoup4
+pdfplumber
+geopy
+
+# Optimization
+pyomo
+gurobipy>=13.0,<14.0   # licence is for v13
+highspy                # appsi_highs (benchmarking)
+pyscipopt              # scip_direct (benchmarking)
+
+# Notebooks
+ipykernel
+
+# Not imported at the moment, kept on purpose
+streamlit>=1.36,<2.0
+scipy>=1.11,<2.0
+rapidocr
+pymupdf
+shapely
+seaborn
+networkx
+osmnx
