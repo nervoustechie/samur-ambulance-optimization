@@ -82,3 +82,4 @@ Icon?
 Thumbs.db
 .cursorignore
 .cursorindexingignore*.webarchive
+*.webarchive
